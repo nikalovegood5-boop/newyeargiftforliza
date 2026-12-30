@@ -442,6 +442,103 @@ body {
     }
 }
 
+@media (max-width: 500px) {
+    .screen {
+        min-height: 100svh;
+        padding: max(16px, env(safe-area-inset-top))
+                 16px
+                 max(16px, env(safe-area-inset-bottom));
+    }
+
+    .envelope {
+        width: min(100%, 300px);
+    }
+
+    .buttons,
+    .question-buttons {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .btn {
+        min-height: 44px;
+        padding: 11px clamp(20px, 7vw, 32px);
+    }
+
+    .gift-options {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .gift {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 18px 10px;
+    }
+
+    .gift img {
+        width: clamp(72px, 24vw, 100px);
+        height: clamp(72px, 24vw, 100px);
+    }
+
+    .gift p {
+        font-size: 18px;
+    }
+
+    .photo-composition {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(10px, 4vw, 15px);
+    }
+
+    .photo-card {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 160 / 190;
+    }
+
+    .letter-card {
+        width: 100%;
+        min-height: 0;
+        padding: 24px 20px;
+    }
+
+    .letter-card p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .back {
+        top: calc(10px + env(safe-area-inset-top));
+        left: 16px;
+    }
+
+    .heart-page {
+        padding-top: 42px;
+    }
+
+    .new-year-photo {
+        max-height: min(45svh, 350px);
+    }
+}
+
+@media (max-height: 600px) and (max-width: 700px) {
+    .screen {
+        justify-content: flex-start;
+    }
+}
+
+@media (hover: none) {
+    .envelope:hover,
+    .gift:hover,
+    .btn:hover {
+        transform: none;
+    }
+
+    .btn:hover {
+        background: #f5e4df;
+    }
+}
+
 </style>
 </head>
 
